@@ -39,7 +39,7 @@ Ah, you wish to know of me? Then lend me your ears, good traveler, for this is a
 | Quest | The Tale |
 | :-- | :-- |
 | 🛡️ **[Saring Web](https://saring-web.vercel.app)** | A Chrome extension that smites gambling ads, popups, and their wicked banners before they ever reach your eyes! No browser shall suffer such villainy while I stand guard! |
-| ⚙️ **[Faust Store](https://github.com/4anzer/Faust-Store)** · [visit](https://faust-store.vercel.app) | A merchant hall for in-game items and services, cloaked in the gloom of Limbus Company and its kin. Faust knows... and now, so do you! |
+| ⚙️ **[Faust Store](https://faust-store.vercel.app)** | A merchant hall for in-game items and services, cloaked in the gloom of Limbus Company and its kin. Faust knows... and now, so do you! |
 
 ## 🗡️ The Vows of This Knight
 
