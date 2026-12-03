@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Hark! 'Tis I, 4anzer, aspiring Fixer of The City">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0906"/>
+      <stop offset="1" stop-color="#1c1609"/>
+    </linearGradient>
+    <linearGradient id="lance" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f5c518" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#f5c518"/>
+      <stop offset="1" stop-color="#f5c518" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .title { font: 800 58px Georgia, 'Times New Roman', serif; fill: #f5c518; letter-spacing: 2px; }
+      .sub { font: 600 22px Georgia, 'Times New Roman', serif; fill: #e8dcc0; letter-spacing: 1px; }
+      .tag { font: 700 13px 'Courier New', monospace; fill: #b8860b; letter-spacing: 4px; }
+      .win { fill: #f5c518; animation: flicker 4s infinite; }
+      .w2 { animation-delay: 1.3s; } .w3 { animation-delay: 2.6s; }
+      .rise { animation: rise 1.2s ease-out both; }
+      .rise2 { animation: rise 1.2s ease-out .4s both; }
+      .sweep { animation: sweep 3.5s ease-in-out infinite; }
+      @keyframes flicker { 0%,100% { opacity: .85 } 45% { opacity: .2 } 55% { opacity: .9 } }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+      @keyframes sweep { 0%,100% { opacity: .35 } 50% { opacity: 1 } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#sky)"/>
+  <circle cx="1010" cy="92" r="58" fill="#f5c518" opacity=".12"/>
+  <circle cx="1010" cy="92" r="40" fill="#f5c518" opacity=".18"/>
+
+  <g fill="#15110a">
+    <rect x="0" y="210" width="70" height="110"/><rect x="60" y="170" width="55" height="150"/>
+    <rect x="120" y="230" width="80" height="90"/><rect x="190" y="150" width="45" height="170"/>
+    <rect x="240" y="200" width="90" height="120"/><rect x="760" y="190" width="70" height="130"/>
+    <rect x="830" y="140" width="50" height="180"/><rect x="885" y="215" width="85" height="105"/>
+    <rect x="970" y="165" width="60" height="155"/><rect x="1035" y="225" width="75" height="95"/>
+    <rect x="1110" y="180" width="90" height="140"/>
+  </g>
+  <g>
+    <rect class="win" x="75" y="190" width="6" height="8"/><rect class="win w2" x="200" y="175" width="6" height="8"/>
+    <rect class="win w3" x="265" y="220" width="6" height="8"/><rect class="win w2" x="845" y="165" width="6" height="8"/>
+    <rect class="win" x="985" y="190" width="6" height="8"/><rect class="win w3" x="1135" y="205" width="6" height="8"/>
+  </g>
+
+  <rect class="sweep" x="0" y="300" width="1200" height="3" fill="url(#lance)"/>
+
+  <text class="tag" x="600" y="62" text-anchor="middle">THE CITY · DISTRICT UNKNOWN · FIXER-IN-TRAINING</text>
+  <text class="title rise" x="600" y="148" text-anchor="middle">HARK! 'TIS I, 4ANZER!</text>
+  <text class="sub rise2" x="600" y="192" text-anchor="middle">Student of Primakara University · Aspiring Fixer of Code · Champion of Justice</text>
+</svg>
